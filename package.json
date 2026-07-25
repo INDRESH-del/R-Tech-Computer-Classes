@@ -1,0 +1,12 @@
+{
+  "name": "r-tech-computer-classes",
+  "version": "1.0.0",
+  "description": "A modern, responsive website for R-Tech Computer Classes — a leading IT training institute in Unnao, Uttar Pradesh.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
